@@ -36,14 +36,9 @@ function placeholder(id: string, nameJp: string, nameDutch: string, category: Ca
   };
 }
 
-export const yokoUkemi       = placeholder('yoko-ukemi',        'Yoko-ukemi',        'Zijwaartse val',                    'ukemi',     'orange');
-export const osotoGari        = placeholder('osoto-gari',        'Osoto-gari',        'Grote buitenwaartse zwiep',         'tachi_waza','orange');
-export const yokoShihoGatame  = placeholder('yoko-shiho-gatame', 'Yoko-shiho-gatame', 'Dwarse vierpuntshoudgreep',         'ne_waza',  'orange');
-export const maeUkemi         = placeholder('mae-ukemi',         'Mae-ukemi',         'Voorwaartse val',                   'ukemi',     'green');
-export const deAshiBarai      = placeholder('de-ashi-barai',     'De-ashi-barai',     'Voorwaartse enkelveeg',             'tachi_waza','green');
-export const kuzureKesaGatame = placeholder('kuzure-kesa-gatame','Kuzure-kesa-gatame','Gewijzigde sjaalgreep',             'ne_waza',  'green');
-export const oUchiGari        = placeholder('o-uchi-gari',       'O-uchi-gari',       'Grote binnenwaartse maaislag',      'tachi_waza','blue');
-export const koUchiGari       = placeholder('ko-uchi-gari',      'Ko-uchi-gari',      'Kleine binnenwaartse maaislag',     'tachi_waza','blue');
-export const kamiShihoGatame  = placeholder('kami-shiho-gatame', 'Kami-shiho-gatame', 'Bovenwaartse vierpuntshoudgreep',   'ne_waza',  'blue');
-export const moroteSeoinNage  = placeholder('morote-seoi-nage',  'Morote-seoi-nage',  'Tweehands schouderworp',            'tachi_waza','brown');
-export const tateShihoGatame  = placeholder('tate-shiho-gatame', 'Tate-shiho-gatame', 'Lengtewaartse vierpuntshoudgreep',  'ne_waza',  'brown');
+export const yokoShihoGatame  = placeholder('yoko-shiho-gatame', 'Yoko-shiho-gatame', 'Dwarse vierpuntshoudgreep',        'ne_waza',   'orange');
+export const kuzureKesaGatame = placeholder('kuzure-kesa-gatame','Kuzure-kesa-gatame','Gewijzigde sjaalgreep',            'ne_waza',   'green');
+export const koUchiGari       = placeholder('ko-uchi-gari',      'Ko-uchi-gari',      'Kleine binnenwaartse maaislag',    'tachi_waza','blue');
+export const kamiShihoGatame  = placeholder('kami-shiho-gatame', 'Kami-shiho-gatame', 'Bovenwaartse vierpuntshoudgreep',  'ne_waza',   'blue');
+export const moroteSeoinNage  = placeholder('morote-seoi-nage',  'Morote-seoi-nage',  'Tweehands schouderworp',           'tachi_waza','brown');
+export const tateShihoGatame  = placeholder('tate-shiho-gatame', 'Tate-shiho-gatame', 'Lengtewaartse vierpuntshoudgreep', 'ne_waza',   'brown');

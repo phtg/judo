@@ -2,10 +2,15 @@ import type { Technique, TipColor } from './techniques/types';
 import { ushiroUkemi } from './techniques/ushiro-ukemi';
 import { oGoshi } from './techniques/o-goshi';
 import { honKesaGatame } from './techniques/hon-kesa-gatame';
+import { yokoUkemi } from './techniques/yoko-ukemi';
+import { osotoGari } from './techniques/osoto-gari';
+import { maeUkemi } from './techniques/mae-ukemi';
+import { deAshiBarai } from './techniques/de-ashi-barai';
+import { oUchiGari } from './techniques/o-uchi-gari';
 import {
-  yokoUkemi, osotoGari, yokoShihoGatame,
-  maeUkemi, deAshiBarai, kuzureKesaGatame,
-  oUchiGari, koUchiGari, kamiShihoGatame,
+  yokoShihoGatame,
+  kuzureKesaGatame,
+  koUchiGari, kamiShihoGatame,
   moroteSeoinNage, tateShihoGatame,
 } from './techniques/placeholders';
 
